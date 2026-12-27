@@ -1,0 +1,30 @@
+# Fujifilm's own material: downloaded for reference on the machine that needs it, never committed.
+# Regenerate it with tools/fetch-manual.sh.
+reference/manual/
+reference/diagrams/
+
+# Photos never go in this repository. The one exception is the CC0 sample that tests the EXIF reader.
+practice/
+*.[jJ][pP][gG]
+*.[jJ][pP][eE][gG]
+*.[pP][nN][gG]
+*.[wW][eE][bB][pP]
+*.[hH][eE][iI][cC]
+*.[hH][eE][iI][fF]
+*.[hH][iI][fF]
+*.[rR][aA][fF]
+*.[dD][nN][gG]
+*.[mM][oO][vV]
+*.[mM][pP]4
+*.[gG][iI][fF]
+*.[tT][iI][fF]
+*.[tT][iI][fF][fF]
+!reference/samples/xt5-austria-pavilion-expo2025-first256k.jpg
+
+# Settings and keys
+.env*
+*.pem
+*.key
+
+.DS_Store
+node_modules/
