@@ -45,7 +45,6 @@ window.XT5 = window.XT5 || {};
           { control: 'lens-ois-switch', v: 'ON', why: 'You are holding the camera by hand.' }
         ],
         menu: [
-          { id: 'self-timer', v: 'OFF', why: 'C4 has a 2-second delay for tripod shots. You don\'t need it here.' },
           { id: 'multi-exposure', v: 'ON › BRIGHT', why: 'BRIGHT keeps the brighter of the two shots at every point, so lit things show and dark sky disappears.' }
         ],
         steps: [
@@ -61,7 +60,7 @@ window.XT5 = window.XT5 || {};
           'You can zoom or turn the camera upside down between the two shots.'
         ],
         saved: 'The finished picture is a JPEG. The manual doesn\'t say what happens to the RAW files. X-T5 owners report that with FINE+RAW, which all your presets use, the camera also keeps the RAW of each separate shot.',
-        after: 'Set MULTI EXPOSURE to OFF and turn the exposure compensation dial back to 0. For your next tripod shot with C4, set SELF-TIMER back to 2 SEC.',
+        after: 'Set MULTI EXPOSURE to OFF and turn the exposure compensation dial back to 0.',
         sources: [S.multi, S.multiHow, S.multiIdeas, S.multiRaw, S.multiGrey]
       },
       {
@@ -83,7 +82,7 @@ window.XT5 = window.XT5 || {};
           { control: 'lens-ois-switch', v: 'OFF', why: 'On a tripod there is no shake to correct.' }
         ],
         menu: [
-          { id: 'self-timer', v: '2 SEC', why: 'So your finger isn\'t shaking the camera when the shutter opens. C4 sets it, but the timer goes back to OFF when you switch the camera off, so check it.' }
+          { id: 'self-timer', v: '2 SEC', why: 'So your finger isn\'t shaking the camera when the shutter opens. C4 leaves the timer off, and it goes back to OFF whenever you switch the camera off, so set it each time.' }
         ],
         steps: [
           { text: 'Find a road with steady traffic. Buses are best, because their lights are high up. Both of you stay on the pavement, well back from the kerb.' },
@@ -120,7 +119,7 @@ window.XT5 = window.XT5 || {};
           { control: 'lens-ois-switch', v: 'OFF', why: 'On a tripod there is no shake to correct.' }
         ],
         menu: [
-          { id: 'self-timer', v: '2 SEC', why: 'So your finger isn\'t shaking the camera. On your own, choose 10 SEC to get into place. The timer goes back to OFF when you switch the camera off, so check it.' }
+          { id: 'self-timer', v: '2 SEC', why: 'So your finger isn\'t shaking the camera. On your own, choose 10 SEC to get into place. C4 leaves the timer off, so set it each time.' }
         ],
         steps: [
           { text: 'Put the camera on the tripod and frame the empty scene, with space round it for the drawing.' },
@@ -192,7 +191,7 @@ window.XT5 = window.XT5 || {};
           { control: 'lens-ois-switch', v: 'OFF', why: 'On a tripod there is no shake to correct.' }
         ],
         menu: [
-          { id: 'self-timer', v: '2 SEC', why: 'Gives you time to move your hand to the zoom ring. The timer goes back to OFF when you switch the camera off, so check it.' }
+          { id: 'self-timer', v: '2 SEC', why: 'Gives you time to move your hand to the zoom ring. C4 leaves the timer off, so set it each time.' }
         ],
         steps: [
           { text: 'Put the camera on the tripod or a wall, with a lit building, a sign or a big wheel right in the middle of the picture. All the lines run outwards from there.' },

@@ -59,7 +59,7 @@ XT5.presets = [
       { id: 'wrap-focus-point', v: 'DISABLE', why: 'The focus frame stops at the edge of the screen instead of jumping to the other side.' },
       { id: 'pre-shot', v: 'OFF', why: 'Saves frames from just before you press all the way, which a still scene doesn\'t need. It only works with ELECTRONIC SHUTTER on the CH position.' }
     ],
-    tips: ['Golden hour (the hour after sunrise and before sunset) gives the warmest light.', 'For buildings keep the camera level so vertical lines stay vertical; step back and zoom in rather than tilting up.', 'At dusk use a tripod and the 2-second self-timer, and take the UV filter off if there are bright lights in the frame.']
+    tips: ['Golden hour (the hour after sunrise and before sunset) gives the warmest light.', 'For buildings keep the camera level so vertical lines stay vertical; step back and zoom in rather than tilting up.', 'At dusk use a tripod and the 2-second self-timer, and take the UV filter off if there are bright lights in the frame.', 'Shooting towards the sun: take the UV filter off and turn the exposure compensation dial to -⅔ or -1. The sky keeps its colour, and whatever stands against it turns into a dark outline. To keep detail in the ground as well, leave that dial at 0, set DYNAMIC RANGE to 400% and turn the ISO dial to 500. At sunrise and sunset, set WHITE BALANCE to DAYLIGHT, because AUTO can take out some of the orange. Afterwards, put all of these back.', 'Keep the sun itself just outside the frame, or hide it behind a tower, a tree or a cloud. Fujifilm warns that pointing the camera at the sun can damage the sensor and the viewfinder, and that looking at it through the viewfinder can hurt your eyes.', 'When 18 mm isn\'t wide enough: step back if you can, or turn the camera upright for something tall. For a wide view with nothing moving in it, turn the drive dial to the panorama symbol, stay at 18–35 mm and swing the camera slowly along the arrow. Then turn the drive dial back to S. Indoors, where you can\'t step back, use your Pixel\'s 0.5x camera: it sees much wider than this lens.']
   },
   {
     id: 'wildlife', name: 'Wildlife: birds and animals', bank: 'C2', scene: 'wildlife',
@@ -123,7 +123,7 @@ XT5.presets = [
   },
   {
     id: 'night', name: 'Night and low light', bank: 'C4', scene: 'nightcity',
-    summary: 'City streets, lit buildings and dusk skies: hand-held with the lens wide open and auto ISO, or on a tripod with low ISO and long exposures. The bank is the same for both; only the dials change.',
+    summary: 'City streets, lit buildings and dusk skies: hand-held with the lens wide open and auto ISO, or on a tripod with low ISO and long exposures. The bank is the same for both: change the dials, and set the self-timer for the tripod.',
     dialsTitle: 'Hand-held',
     dials: [
       { control: 'shutter-dial', v: 'A', why: 'A mode: you set the aperture, the camera finds the shutter speed.' },
@@ -158,9 +158,9 @@ XT5.presets = [
       { id: 'film-simulation', v: 'PROVIA/STANDARD', why: 'Clean, natural night colour. For a moody, filmic night try ETERNA/CINEMA or CLASSIC Neg.' },
       { id: 'shutter-type', v: 'MECHANICAL SHUTTER', why: 'The electronic shutter can show banding under LED and street lights, and Bulb with it is fixed at 1 s.' },
       { id: 'af-mode', v: 'SINGLE POINT', why: 'Put the point on a lit edge or a light: autofocus needs some contrast in the dark.' },
-      { id: 'af-illuminator', v: 'ON', why: 'The small lamp helps autofocus in the dark. Turn it off around people.' },
+      { id: 'af-illuminator', v: 'OFF', why: 'The lamp is for subjects close by, not lit buildings, and it distracts people in a dark street or a church (advice). Focus on a lit edge instead. Turn it ON for something close to you in the dark.' },
       { id: 'mf-assist', v: 'FOCUS PEAK HIGHLIGHT', why: 'If autofocus gives up, focus by hand on a light and watch the highlight.' },
-      { id: 'self-timer', v: '2 SEC', why: 'On a tripod, the 2-second delay stops your finger shaking the camera. Set it back to OFF for hand-held shots.' },
+      { id: 'self-timer', v: 'OFF', note: 'on a tripod: 2 SEC', why: 'Hand-held, every shot is taken the moment you press. On a tripod choose 2 SEC, so your finger isn\'t shaking the camera. The timer goes back to OFF when you switch the camera off.' },
       { id: 'color-chrome-effect', v: 'WEAK', why: 'Keeps texture in bright neon and coloured signs.' },
       { id: 'color-chrome-fx-blue', v: 'OFF', why: 'Leaves the blue-hour sky as it is.' },
       { id: 'grain-effect', v: 'OFF', why: 'High ISO already adds grain.' },
@@ -182,11 +182,11 @@ XT5.presets = [
       { id: 'wrap-focus-point', v: 'DISABLE', why: 'The focus frame stops at the edge of the screen instead of jumping to the other side.' },
       { id: 'pre-shot', v: 'OFF', why: 'Saves frames from just before you press all the way. It only works with ELECTRONIC SHUTTER on the CH position, and this bank uses neither.' }
     ],
-    tips: ['Blue hour, the 20–40 minutes after sunset, gives a deep blue sky instead of black.', 'Take the UV filter off when street lights or a bright moon are in the frame: it causes ghost reflections (see the Kit tab).', 'Hand-held at 18 mm with stabilisation you can often get sharp shots at 1/8 s or slower: brace against a wall and press gently.', 'Your Pixel\'s Night Sight merged many frames into one. The X-T5 records a single exposure, so a tripod (or a steady surface) does that job instead.', 'The hand-held dials also suit dim interiors such as museums. Turn the exposure compensation dial to 0 there, because the room shouldn\'t look like night, and set AF ILLUMINATOR to OFF around people.']
+    tips: ['Blue hour, the 20–40 minutes after sunset, gives a deep blue sky instead of black.', 'Take the UV filter off when street lights or a bright moon are in the frame: it causes ghost reflections (see the Kit tab).', 'Hand-held at 18 mm with stabilisation you can often get sharp shots at 1/8 s or slower: brace against a wall and press gently.', 'Your Pixel\'s Night Sight merged many frames into one. The X-T5 records a single exposure, so a tripod (or a steady surface) does that job instead.', 'The hand-held dials also suit dim interiors such as museums and churches. Turn the exposure compensation dial to 0 there, because the room shouldn\'t look like night. For stained glass or a bright window, turn it back to -⅔ or -1 so the glass keeps its colour.']
   },
   {
     id: 'street', name: 'Street and travel', bank: 'C1', scene: 'street',
-    summary: 'Ready for anything as you walk: enough depth of field, a quick shutter and a filmic look.',
+    summary: 'Ready for anything as you walk: enough depth of field, a quick shutter and clean, natural colour.',
     dials: [
       { control: 'shutter-dial', v: 'A', why: 'A mode with auto ISO handles changing light street to street.' },
       { control: 'lens-aperture-switch', v: 'Ring', set: 'ring', why: 'So the aperture ring sets the f-number.' },
@@ -199,8 +199,8 @@ XT5.presets = [
     ],
     menu: [
       { id: 'iso-auto-setting', v: 'AUTO2 (MAX. SENSITIVITY 6400, MIN. SHUTTER SPEED 1/250)', why: 'Up to ISO 6400 while keeping 1/250 s, fast enough for people walking. On a new camera MAX. SENSITIVITY is 3200 and MIN. SHUTTER SPEED is AUTO, so set both.' },
-      { id: 'film-simulation', v: 'CLASSIC CHROME', why: 'Muted colour and strong shadows, a classic street look. CLASSIC Neg. is a punchier alternative.' },
-      { id: 'grain-effect', v: 'WEAK, SMALL', why: 'A touch of film grain suits the look; leave it off if you prefer clean files.' },
+      { id: 'film-simulation', v: 'PROVIA/STANDARD', why: 'True colour for painted houses, signs, blue skies and faces alike. For stronger colour try Velvia/VIVID; for a muted, classic street look try CLASSIC CHROME.' },
+      { id: 'grain-effect', v: 'OFF', why: 'Clean files. If you choose CLASSIC CHROME, WEAK and SMALL adds a touch of film grain that suits it.' },
       { id: 'color-chrome-effect', v: 'WEAK', why: 'Keeps texture in bright signs and painted walls.' },
       { id: 'dynamic-range', v: 'AUTO', why: 'Lets the camera protect highlights in harsh sun and shade.' },
       { id: 'face-eye-detection-setting', v: 'FACE DETECTION ON: EYE AUTO', why: 'Picks out people in a busy frame.' },
@@ -223,14 +223,14 @@ XT5.presets = [
       { id: 'drive-setting', v: 'CL LOW SPEED BURST: 5.0fps', why: 'For the CL position, when a moment is unfolding.' },
       { id: 'self-timer', v: 'OFF', why: 'Every shot is taken the moment you press.' },
       { id: 'is-mode', v: 'CONTINUOUS', why: 'A steady view while you frame.' },
-      { id: 'image-quality', v: 'FINE+RAW', why: 'Two files per shot: a JPEG with the CLASSIC CHROME look, ready to share, and a RAW if you want a different look later.' },
+      { id: 'image-quality', v: 'FINE+RAW', why: 'Two files per shot: a JPEG ready to share, and a RAW if you want a different look later.' },
       { id: 'raw-recording', v: 'LOSSLESS COMPRESSED', why: 'The same quality as UNCOMPRESSED in smaller files.' },
       { id: 'select-jpeg-heif', v: 'JPEG', why: 'The picture saved beside the RAW. JPEG opens on everything; HEIF doesn\'t.' },
       { id: 'af-point-display', v: 'ON', why: 'In WIDE/TRACKING and ZONE it also shows the focus points that aren\'t in use, so you can line your subject up with them. The ones in use are green. If the extra points distract you, set it to OFF.' },
       { id: 'wrap-focus-point', v: 'DISABLE', why: 'The focus frame stops at the edge of the screen instead of jumping to the other side.' },
       { id: 'pre-shot', v: 'OFF', why: 'Saves frames from just before you press all the way. It only works with ELECTRONIC SHUTTER on the CH position, and this bank uses neither.' }
     ],
-    tips: ['Travel: 18 mm for streets and buildings, 135 mm to pick out details and faces from a distance.', 'For quiet places switch SHUTTER TYPE to ELECTRONIC SHUTTER (silent), but watch for banding under LED lights.', 'Keep the camera on and the lens cap off as you walk; be respectful when photographing people.', 'After dark, switch to Night and low light (C4) and turn the dials to its hand-held settings: f/8 lets in too little light for a dark street. For people walking, set SELF-TIMER to OFF and raise MIN. SHUTTER SPEED (in ISO AUTO SETTING, AUTO3) from 1/30 to 1/125.', 'To follow someone, put the focus frame on them, half-press and keep holding. Letting go stops the tracking. If the camera keeps choosing a different face, set FACE/EYE DETECTION SETTING to OFF. If tracking keeps losing your subject, set AF MODE to SINGLE POINT.', 'Portraits: this bank works for them too. Zoom to 80–135 mm, then turn the aperture ring until the f-number stops going down (about f/5.6 at that zoom). Keep the background well behind the person so that it blurs. For a softer look on skin, set FILM SIMULATION to PRO Neg. Std. Afterwards, turn the ring back to f/8 and FILM SIMULATION back to CLASSIC CHROME.']
+    tips: ['Travel: 18 mm for streets and buildings, 135 mm to pick out details and faces from a distance.', 'For quiet places switch SHUTTER TYPE to ELECTRONIC SHUTTER (silent), but watch for banding under LED lights.', 'Keep the camera on and the lens cap off as you walk; be respectful when photographing people.', 'After dark, switch to Night and low light (C4) and turn the dials to its hand-held settings: f/8 lets in too little light for a dark street. For people walking, raise MIN. SHUTTER SPEED (in ISO AUTO SETTING, AUTO3) from 1/30 to 1/125.', 'To follow someone, put the focus frame on them, half-press and keep holding. Letting go stops the tracking. If the camera keeps choosing a different face, set FACE/EYE DETECTION SETTING to OFF. If tracking keeps losing your subject, set AF MODE to SINGLE POINT.', 'Portraits: this bank works for them too. Zoom to 80–135 mm, then turn the aperture ring until the f-number stops going down (about f/5.6 at that zoom). Keep the background well behind the person so that it blurs. For a softer look on skin, set FILM SIMULATION to PRO Neg. Std. Afterwards, turn the ring back to f/8 and FILM SIMULATION back to PROVIA/STANDARD.', 'For a building with people in front of it, set FACE/EYE DETECTION SETTING to OFF. Otherwise a passer-by\'s face can take the focus and set the brightness.', 'On a dull day, or in shade, turn the aperture ring to f/5.6. That lets in twice the light, so the ISO can halve, and at 18 mm everything from about 3 m away still looks sharp.']
   },
   {
     id: 'closeup', name: 'Close-ups of plants and flowers', bank: 'C6', scene: 'closeup',
