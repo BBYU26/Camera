@@ -1,6 +1,6 @@
 // City street (C1 Street and travel): overcast daylight, a row of shop fronts and town houses across a
 // wide street, a side street that ends at a church tower 150 m away, a walker 5 m away, a small car
-// passing at 10 m and a lamp post 2.2 m away. Soft light, muted Classic Chrome colours.
+// passing at 10 m and a lamp post 2.2 m away. Soft light, muted colours.
 (function () {
   'use strict';
   const Lab = window.Lab, shade = Lab.shade;
